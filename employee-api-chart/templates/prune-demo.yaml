@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: prune-demo-configmap
+  namespace: employee-api
+data:
+  message: "Learning Argo CD pruning"
