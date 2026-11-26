@@ -1,10 +1,11 @@
-apiVersion: apps/v1
+  apiVersion: apps/v1
 kind: Deployment
 
 metadata:
   name: {{ include "employee-api-chart.fullname" . }}
   namespace: employee-api
-
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
 spec:
   replicas: {{ .Values.replicaCount }}
 
